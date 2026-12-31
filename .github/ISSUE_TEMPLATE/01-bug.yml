@@ -1,0 +1,66 @@
+name: "Virtual Fireman bug report"
+description: "Report a problem with orders, controls or installation."
+title: "[Virtual Fireman] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "If a save is affected, stop without saving again. Keep all originals. Only repeat the steps on a disposable career. This report is public."
+  - type: input
+    id: product
+    attributes:
+      label: "Virtual Fireman, Steamwind and ship versions"
+      description: "Check the ZIP names or loader log. Include the vessel and its version if known. Write unknown when unsure."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Sailwind, BepInEx and system versions"
+      description: "Include the game build and operating system if known."
+    validations:
+      required: true
+  - type: dropdown
+    id: installation
+    attributes:
+      label: "How did you install?"
+      options:
+        - "Standard Puffin Bundle plus add-on"
+        - "Puffin Complete Bundle"
+        - "Separate ZIPs"
+        - "Other or unsure"
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: "Other mods and dependencies"
+      description: "Include relevant names and versions or write none. Mention any nonstandard installation steps."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+      description: "Give the equipment, order, displayed task and preset. Mention any recent sleep, reload or manual intervention."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behaviour"
+      description: "What should have happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: "Observed behaviour"
+      description: "What happened instead? Mention any error message or risk to saves."
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Optional diagnostics"
+      description: "Review logs and screenshots first. Remove account names, personal paths, credentials and other private details. Share a short excerpt or redacted attachment only. Keep save files private."

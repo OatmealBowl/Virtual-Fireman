@@ -1,0 +1,27 @@
+name: "Virtual Fireman feature request"
+description: "Propose a change to engineering assistance."
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please search existing requests first. Keep private details out of this public report."
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What are you trying to do?"
+      description: "Describe one situation and who would benefit."
+    validations:
+      required: true
+  - type: textarea
+    id: feature
+    attributes:
+      label: "What would help?"
+      description: "Describe the change and how you would tell it worked."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives and compatibility"
+      description: "Any workaround, control conflict or migration concern?"

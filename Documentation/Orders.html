@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering orders</title>
+<style>
+:root{color:#182e2c;background:#153c36;font:normal 112%/1.6 'Segoe UI',sans-serif}
+body{margin:auto;max-width:52rem;background:#fff9e9}
+header{padding:.85rem 6%;background:#153c36;color:#f2ca89;letter-spacing:.1em;text-transform:uppercase;font:bold .85rem/2 Georgia,serif;border-bottom:.27rem solid #d7a651}
+main{padding:4% 6% 9%;overflow-wrap:anywhere}
+h1,h2{font:normal clamp(2rem,5vw,3.2rem)/1.1 Georgia,serif;color:#153c36;margin:.3em 0}
+h2{font-size:1.6rem;border-top:1px solid #c5b390;margin-top:1.5em;padding-top:.65em}
+a{color:#00625a;text-underline-offset:.17em}
+img{width:100%;height:auto;display:block;border-radius:2px}
+table{font-size:.95em;text-align:left;border-collapse:collapse}
+th{color:#ffedc7;background:#153c36}
+td,th{padding:.6em;vertical-align:top;border-bottom:1px solid #d6c8a9}
+tr:nth-child(odd) td,code,pre{background:#f3ead3}
+li{padding:.3em 0}
+pre{padding:1em;white-space:pre-wrap}
+@media(max-width:32rem){:root{font-size:95%}main{padding:4%}td,th{padding:.34em}}
+@media print{:root,body{background:white;color:black;font-size:11pt}header,th{color:black}h2{break-after:avoid}tr,img{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>Steamwind — Virtual Fireman</header>
+<main>
+<h1>Engineering orders</h1>
+<p><strong>F9</strong> opens the full panel. <strong>Shift + F9</strong> opens quick orders. You can issue orders anywhere aboard an eligible vessel. The game keeps running while the panel is open.</p>
+<p><a href="Orders.png"><img src="Orders.png" alt="Prepare for Departure in progress on Puffin"></a></p>
+<p>Read the machinery summary across the top. <strong>Boiler water</strong> is already inside the boiler. <strong>Feedwater</strong> is the reserve available for pumping. <strong>Bunker</strong> shows stored coal. The green area below tells you what is happening and why an order may be waiting.</p>
+<h2>Choose a job</h2>
+<table>
+<tr><th>Order</th><th>What happens</th></tr>
+<tr><td>Prepare for Departure</td><td>Checks supplies, feeds, charges the grate, lights the fire and builds pressure. Prepares supported feeding and condensing equipment. Leaves movement to you.</td></tr>
+<tr><td>Raise Steam</td><td>Builds steam on the selected boilers. Check the connections and cooling yourself before running the engine.</td></tr>
+<tr><td>Maintain Steam</td><td>Tends working fires to keep a supply of steam. This standing order continues until replaced, interrupted or cancelled.</td></tr>
+<tr><td>Bank Fires</td><td>Cuts the air to save coal during a short stop. Fires can still go out.</td></tr>
+<tr><td>Night Watch</td><td>Choose working steam, reduced steam, banking or shutdown.</td></tr>
+<tr><td>Shut Down</td><td>Stop and isolate propulsion by hand first. Confirm the order to close the draught and secure supported machinery. The boiler cools over time.</td></tr>
+</table>
+<p>One principal order runs at a time. A valid replacement takes over. <strong>Close</strong> and <strong>Esc</strong> leave your order running. <strong>Cancel order</strong> stops the sequence. Coal already tipped onto the grate stays there. Active duties may still operate after cancellation.</p>
+<h2>While you sleep</h2>
+<p>Moor, stop and isolate the engine. Check water and coal before you choose <strong>Night Watch</strong>. For <strong>Working steam</strong> or <strong>Reduced steam</strong> start with a working fire and connected boiler. The watch consumes real stores through the night. <strong>Bank fires overnight</strong> reduces the air without promising a live fire by morning. <strong>Shut Down</strong> needs confirmation.</p>
+<p>When you wake, check the pressure, fire and water. If you need a fresh start, choose <strong>Prepare for Departure</strong>. After loading a save, read the current task and check the fittings before selecting <strong>Resume</strong> or a fresh order. You must admit steam yourself.</p>
+<h2>More orders</h2>
+<ul><li><strong>Light or Relight Fires</strong> charges and lights without waiting for steam. <strong>Replenish Fires</strong> adds coal. <strong>Fill Boiler</strong> pumps to the vessel’s working level.</li><li><strong>Economical Steaming</strong> and <strong>Maximum Steam</strong> set different steam targets on working boilers. The regulator, direction and speed stay under your control.</li><li><strong>Start Condenser</strong> selects the fitted cooling equipment. <strong>Stop Condenser</strong> increases water demand. A mechanical pump needs shaft rotation. <strong>Start Mechanical Feed</strong> and <strong>Stop Mechanical Feed</strong> adjust its bypass. Check the hand pump when stopped.</li><li>Where individual boilers are available, select one before <strong>Bring Boiler Online</strong> or <strong>Take Boiler Offline</strong>. Keep a working supply to the same steam line under way. Check pressure and the remaining boiler’s capacity.</li></ul>
+<p>The equipment determines which jobs appear. A temporarily unavailable order explains what to check. Mistakes are easier to spot in <strong>History</strong>.</p>
+<h2>Choose continuing duties</h2>
+<p><a href="Automation.png"><img src="Automation.png" alt="The Automation tab aboard Puffin with Full Assistance selected"></a></p>
+<p><strong>Manual</strong> leaves continuous duties off. <strong>Basic Assistance</strong> tends the fire and feedwater, including a mechanical pump where available. <strong>Full Assistance</strong> enables every supported duty, including equipment you fit later. <strong>Custom</strong> lets you change individual rows. Choose <strong>Save &amp; close</strong> to keep changes.</p>
+<table>
+<tr><th>Duty</th><th>Authority</th></tr>
+<tr><td>Automatic firing</td><td>Adds bunker coal to an active fire. Use an order to light a cold grate.</td></tr>
+<tr><td>Automatic feedwater</td><td>Uses the hand pump when needed. You refill the tank.</td></tr>
+<tr><td>Automatic draught</td><td>Trims the air. Deliberately closed or banked fires stay that way.</td></tr>
+<tr><td>Pressure management</td><td>Uses the firing and draught duties you enable to balance steam demand.</td></tr>
+<tr><td>Multiple boilers</td><td>Balances working boilers on a shared main. Starting or reconnecting a cold or isolated boiler needs an explicit order.</td></tr>
+<tr><td>Mechanical feed pump</td><td>Adjusts the bypass with the shaft turning. Enable automatic feedwater for hand pump backup.</td></tr>
+<tr><td>Condenser management</td><td>Uses fitted cooling equipment. Restore a deliberately stopped condenser with Start Condenser.</td></tr>
+</table>
+<p>Choose <strong>This vessel</strong> for a local override or <strong>Global defaults</strong> for ships without one. On suitable vessels you can set a different watch for each boiler. Changing the whole vessel’s preset clears individual boiler overrides. <strong>Use global defaults</strong> restores inheritance.</p>
+<h2>Changing your mind</h2>
+<p>Operate a fitting and the watch gives you priority. Ordinary continuous duties allow time for your adjustment. A held shovel or open door reserves firing. If an order suspends, put the fitting down, check the task and choose <strong>Resume</strong>. A fresh order may carry out its own necessary work even in Manual. To take every job back, cancel the current order and save <strong>Manual</strong>.</p>
+<p>On <strong>Settings</strong>, select a shortcut, then press a key or Shift with a key. Press <strong>Delete</strong> to clear an optional binding or <strong>Esc</strong> to cancel rebinding. Individual order shortcuts start unbound. <strong>Tab</strong> and the arrow keys move between controls. <strong>Enter</strong> or <strong>Space</strong> activates the selected control. Warnings and order updates start on. Completion sound and the compact status display start off.</p>
+<p><a href="QuickStart.md">Cold-start checklist</a> · <a href="Compatibility.md">Compatibility and removal</a> · <a href="Troubleshooting.md">Troubleshooting</a></p>
+</main>
+</body>
+</html>

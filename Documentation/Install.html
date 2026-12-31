@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Virtual Fireman</title>
+<style>
+:root{color:#182e2c;background:#153c36;font:normal 112%/1.6 'Segoe UI',sans-serif}
+body{margin:auto;max-width:52rem;background:#fff9e9}
+header{padding:.85rem 6%;background:#153c36;color:#f2ca89;letter-spacing:.1em;text-transform:uppercase;font:bold .85rem/2 Georgia,serif;border-bottom:.27rem solid #d7a651}
+main{padding:4% 6% 9%;overflow-wrap:anywhere}
+h1,h2{font:normal clamp(2rem,5vw,3.2rem)/1.1 Georgia,serif;color:#153c36;margin:.3em 0}
+h2{font-size:1.6rem;border-top:1px solid #c5b390;margin-top:1.5em;padding-top:.65em}
+a{color:#00625a;text-underline-offset:.17em}
+img{width:100%;height:auto;display:block;border-radius:2px}
+table{font-size:.95em;text-align:left;border-collapse:collapse}
+th{color:#ffedc7;background:#153c36}
+td,th{padding:.6em;vertical-align:top;border-bottom:1px solid #d6c8a9}
+tr:nth-child(odd) td,code,pre{background:#f3ead3}
+li{padding:.3em 0}
+pre{padding:1em;white-space:pre-wrap}
+@media(max-width:32rem){:root{font-size:95%}main{padding:4%}td,th{padding:.34em}}
+@media print{:root,body{background:white;color:black;font-size:11pt}header,th{color:black}h2{break-after:avoid}tr,img{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>Steamwind — Virtual Fireman</header>
+<main>
+<h1>Install Virtual Fireman</h1>
+<p><strong>For Windows x64, Sailwind 1.0.7 and <a href="https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5">BepInEx 5.4.23.5</a>.</strong> Use your own copy of the game. Virtual Fireman needs Steamwind 0.6.1. It works aboard compatible vessels and adds no vessel of its own.</p>
+<h2>Before you start</h2>
+<p>Quit and wait for Steam to finish syncing. Back up <code>%USERPROFILE%\AppData\LocalLow\Raw Lion Workshop\Sailwind</code> and your current plugins, settings and ZIPs together, outside the game. Include every slot and companion file. Separate mod profiles can use the same saves.</p>
+<p>In Steam, open <strong>Manage → Browse local files</strong> for Sailwind. This folder contains <code>Sailwind.exe</code>. If you already run a working BepInEx 5 installation, keep it. Otherwise extract <code>BepInEx_win_x64_5.4.23.5.zip</code> there, including <code>winhttp.dll</code> and <code>doorstop_config.ini</code>. Run to the menu once, quit and check for <code>BepInEx/LogOutput.log</code>.</p>
+<h2>Choose one install path</h2>
+<ul><li><strong>Already have a compatible vessel?</strong> Install <a href="https://github.com/OatmealBowl/Steamwind/releases">Steamwind-0.6.1.zip</a> if needed. Add <strong>VirtualFireman-0.1.0.zip</strong> from the release assets.</li><li><strong>Want the launch as well?</strong> <a href="https://github.com/OatmealBowl/Puffin/releases">Puffin-Complete-Bundle-0.6.2.zip</a> includes Puffin, Steamwind and Virtual Fireman. The standard Puffin Bundle leaves out Virtual Fireman.</li></ul>
+<p>Check each ZIP’s SHA-256 against its release. Extract the ZIP outside the game. Merge its <strong>BepInEx</strong> folder beside <code>Sailwind.exe</code>. Keep all notices and the illustrated guides. If using a managed profile, install in that profile only. Keep exactly one copy of each plugin.</p>
+<pre>BepInEx/plugins/Steamwind/Steamwind.dll
+BepInEx/plugins/VirtualFireman/VirtualFireman.dll</pre>
+<p>For Puffin, also check <code>BepInEx/plugins/Puffin/Puffin.dll</code> is version 0.6.2. The SDK and GitHub source archives are unnecessary for play.</p>
+<h2>Check your log</h2>
+<p>Before opening a save, look in the current <code>BepInEx/LogOutput.log</code> for <code>Steamwind API 1 ready</code>, <code>Virtual Fireman 0.1.0</code> and your ship’s plugin. Check for errors after the loading lines. Stop if anything is missing. Once aboard, open <strong>F9</strong>. A new configuration starts in <strong>Manual</strong>.</p>
+<p><a href="QuickStart.md">First departure</a> · <a href="Compatibility.md">Updates, removal and rollback</a> · <a href="Troubleshooting.md">Troubleshooting</a></p>
+</main>
+</body>
+</html>
